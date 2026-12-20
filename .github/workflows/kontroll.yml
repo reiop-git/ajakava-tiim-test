@@ -1,0 +1,8 @@
+name: Kontroll
+on: [push, pull_request]
+jobs:
+  html:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - run: npx --yes html-validate "**/*.html"
